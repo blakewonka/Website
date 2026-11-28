@@ -32,6 +32,10 @@ a{color:inherit;text-decoration:underline;text-decoration-skip-ink:none;text-und
 .chip:hover{background:var(--hover)}
 .chip:active{background:var(--press)}
 a:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.grid a{display:block;border-radius:12px;overflow:hidden;background:var(--hover);transition:transform .05s}
+.grid a:active{transform:scale(.98)}
+.grid img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 </style>
 </head>
 <body>
@@ -41,6 +45,10 @@ a:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 <h1>Wallpapers & Images</h1>
 <p>Images from around the world that I'd love to see and use.</p>
 </header>
+
+<section class="grid" aria-label="Wallpapers">
+<a href="/assets/wallpapers/nasa-x-59.webp" target="_blank" rel="noopener"><img src="/assets/wallpapers/nasa-x-59.webp" alt="NASA X-59 quiet supersonic aircraft, tail and fuselage against a blue sky" width="2000" height="1333" loading="lazy" decoding="async"></a>
+</section>
 
 </main>
 </body>
